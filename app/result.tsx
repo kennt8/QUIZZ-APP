@@ -24,8 +24,8 @@ export default function ResultScreen() {
   return (
     <SafeAreaView style={styles.container} edges={["top", "bottom"]}>
       <View style={styles.content}>
-        <Text style={styles.emoji}>🎉</Text>
-        <Text style={styles.title}>Quiz Completed</Text>
+        <Text style={styles.emoji}>🎉🏅</Text>
+        <Text style={styles.title}>Quiz Completed "Lezzgoo!!</Text>
         <Text style={styles.subtitle}>Great job finishing the quiz!</Text>
 
         <View style={styles.cards}>
